@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch Hub PK - Timeless Luxury, Affordable Price</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-black text-white">
+  <nav class="fixed top-0 w-full z-50 bg-black/90 backdrop-blur-md border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <h1 class="luxury-font text-2xl font-bold gradient-gold">Watch Hub PK</h1>
+        <div class="hidden md:flex space-x-8">
+          <a href="#home" class="nav-link text-gray-300">Home</a>
+          <a href="#watches" class="nav-link text-gray-300">Watches</a>
+          <a href="#about" class="nav-link text-gray-300">About</a>
+          <a href="#contact" class="nav-link text-gray-300">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="pt-24 pb-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="luxury-font text-5xl md:text-6xl font-bold gradient-gold mb-4">Timeless Luxury,<br class="hidden md:block">Affordable Price</h2>
+      <p class="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto">Pakistan ki behtareen premium wristwatches — high quality, stylish aur budget friendly.</p>
+      <button onclick="document.getElementById('watches').scrollIntoView({behavior:'smooth'})"
+        class="mt-8 btn-gold text-black font-semibold px-8 py-3 rounded-full">Shop Now</button>
+    </div>
+  </section>
+
+  <section id="watches" class="py-16 bg-gradient-to-b from-black to-gray-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h3 class="luxury-font text-4xl md:text-5xl font-bold gradient-gold mb-3">Our Collection</h3>
+        <input id="search" class="w-full md:w-1/2 mx-auto rounded-xl bg-gray-900/70 border border-gray-700 px-4 py-3 outline-none"
+               placeholder="Search watches..." />
+      </div>
+
+      <div id="grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="watch-card"><img src="images/watch1.jpg" alt="Watch 1"><h3>Black Arabic Aura</h3><p>Rs. 3,399</p><div class="btns"><a class="wa" href="#" onclick="orderOnWhatsApp('Black Arabic Aura', '3399');return false;">Buy on WhatsApp</a><a class="details" href="#">Details</a></div></div>
+        <div class="watch-card"><img src="images/watch2.jpg" alt="Watch 2"><h3>Luxury Gold Watch</h3><p>Rs. 5,999</p><div class="btns"><a class="wa" href="#" onclick="orderOnWhatsApp('Luxury Gold Watch', '5999');return false;">Buy on WhatsApp</a><a class="details" href="#">Details</a></div></div>
+        <div class="watch-card"><img src="images/watch3.jpg" alt="Watch 3"><h3>Silver Classic Chain</h3><p>Rs. 4,299</p><div class="btns"><a class="wa" href="#" onclick="orderOnWhatsApp('Silver Classic Chain', '4299');return false;">Buy on WhatsApp</a><a class="details" href="#">Details</a></div></div>
+        <div class="watch-card"><img src="images/watch4.jpg" alt="Watch 4"><h3>Golden Arabic Dial</h3><p>Rs. 3,998</p><div class="btns"><a class="wa" href="#" onclick="orderOnWhatsApp('Golden Arabic Dial', '3998');return false;">Buy on WhatsApp</a><a class="details" href="#">Details</a></div></div>
+        <div class="watch-card"><img src="images/watch5.jpg" alt="Watch 5"><h3>Luxury Black Steel</h3><p>Rs. 6,499</p><div class="btns"><a class="wa" href="#" onclick="orderOnWhatsApp('Luxury Black Steel', '6499');return false;">Buy on WhatsApp</a><a class="details" href="#">Details</a></div></div>
+        <div class="watch-card"><img src="images/watch6.jpg" alt="Watch 6"><h3>Royal Brown Leather</h3><p>Rs. 3,799</p><div class="btns"><a class="wa" href="#" onclick="orderOnWhatsApp('Royal Brown Leather', '3799');return false;">Buy on WhatsApp</a><a class="details" href="#">Details</a></div></div>
+        <div class="watch-card"><img src="images/watch7.jpg" alt="Watch 7"><h3>Patek Philippe Chain</h3><p>Rs. 3,998</p><div class="btns"><a class="wa" href="#" onclick="orderOnWhatsApp('Patek Philippe Chain', '3998');return false;">Buy on WhatsApp</a><a class="details" href="#">Details</a></div></div>
+        <div class="watch-card"><img src="images/watch8.jpg" alt="Watch 8"><h3>Blue Ocean Dial</h3><p>Rs. 4,499</p><div class="btns"><a class="wa" href="#" onclick="orderOnWhatsApp('Blue Ocean Dial', '4499');return false;">Buy on WhatsApp</a><a class="details" href="#">Details</a></div></div>
+        <div class="watch-card"><img src="images/watch9.jpg" alt="Watch 9"><h3>Rose Gold Premium</h3><p>Rs. 5,199</p><div class="btns"><a class="wa" href="#" onclick="orderOnWhatsApp('Rose Gold Premium', '5199');return false;">Buy on WhatsApp</a><a class="details" href="#">Details</a></div></div>
+        <div class="watch-card"><img src="images/watch10.jpg" alt="Watch 10"><h3>Limited Edition</h3><p>Rs. 7,999</p><div class="btns"><a class="wa" href="#" onclick="orderOnWhatsApp('Limited Edition', '7999');return false;">Buy on WhatsApp</a><a class="details" href="#">Details</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-16 bg-gradient-to-b from-gray-900 to-black">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h3 class="luxury-font text-4xl md:text-5xl font-bold gradient-gold mb-6">About Watch Hub PK</h3>
+      <p class="text-gray-300 text-lg">Hum premium quality luxury watches provide karte hain — elegant, durable aur pocket‑friendly. Pakistan bhar delivery.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">
+        <div class="card-mini"><h4>Premium Quality</h4><p>Handpicked timepieces.</p></div>
+        <div class="card-mini"><h4>Affordable Prices</h4><p>Luxury within budget.</p></div>
+        <div class="card-mini"><h4>Trusted Service</h4><p>Reliable delivery nationwide.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-16 bg-black">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h3 class="luxury-font text-4xl md:text-5xl font-bold gradient-gold mb-8">Get In Touch</h3>
+      <div class="flex flex-col md:flex-row gap-6 justify-center">
+        <a class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-lg" target="_blank" href="https://wa.me/923274961552">WhatsApp: +92 327 4961552</a>
+        <a class="inline-block bg-blue-500 hover:bg-blue-600 text-white font-semibold px-6 py-3 rounded-lg" href="mailto:info@watchhubpk.com">info@watchhubpk.com</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 border-t border-gray-800 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="luxury-font text-2xl font-bold gradient-gold mb-2">Watch Hub PK</div>
+      <p class="text-gray-500 text-sm">© 2024 Watch Hub PK. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
